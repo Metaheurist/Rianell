@@ -14,7 +14,7 @@ pydantic>=2.14.4,<3
 websockets>=15.0.1,<16
 
 # File watching for auto-reload (optional but recommended)
-watchdog>=7.1.0
+watchdog>=7.1.1
 
 # Environment variable management (required for .env file support)
 # Floor >=1.2.3: OSV clean (GHSA-mf9w-mj56-hr94 fixed in 1.2.2).
