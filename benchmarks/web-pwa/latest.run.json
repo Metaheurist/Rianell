@@ -4,45 +4,45 @@
   "kind": "web",
   "status": "ok",
   "meta": {
-    "timestamp_utc": "2026-12-31T15:33:35.502Z",
-    "git_sha": "aa68aed99eb5ca3d58f65f3a535345a3bf94e06d",
+    "timestamp_utc": "2026-12-31T16:00:03.621Z",
+    "git_sha": "0614d1dc2ca7e67f87abc936c6417b98cdd61ba0",
     "runner": "linux",
     "node": "v24.14.1",
-    "github_run_id": "52991144661",
+    "github_run_id": "52995040631",
     "github_run_attempt": "1"
   },
   "lighthouse": {
-    "FCP_ms": 3604,
-    "LCP_ms": 17113,
-    "TBT_ms": 482,
+    "FCP_ms": 3606,
+    "LCP_ms": 22016,
+    "TBT_ms": 232,
     "CLS": 0,
-    "SpeedIndex_ms": 8971,
-    "TTI_ms": 22627
+    "SpeedIndex_ms": 8343,
+    "TTI_ms": 23070
   },
   "nav": [
     {
       "step": "cold_dom_ready_to_main",
-      "ms": 556
+      "ms": 555
     },
     {
       "step": "click_nav-logs",
-      "ms": 167
+      "ms": 161
     },
     {
       "step": "click_nav-charts",
-      "ms": 163
+      "ms": 158
     },
     {
       "step": "click_nav-home",
-      "ms": 259
+      "ms": 221
     },
     {
       "step": "open_settings",
-      "ms": 151
+      "ms": 118
     },
     {
       "step": "warm_reload_to_main",
-      "ms": 334
+      "ms": 472
     }
   ]
 }
