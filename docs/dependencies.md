@@ -26,7 +26,7 @@ The PWA under `apps/pwa-webapp/` has **no** `package.json`; it is bundled with *
 
 | Package | Version |
 |---------|---------|
-| `@babel/core` | 7.29.17 |
+| `@babel/core` | 7.29.21 |
 | `@babel/generator` | ^7.29.8 |
 | `@babel/parser` | ^7.26.7 |
 | `@babel/traverse` | ^7.29.8 |
