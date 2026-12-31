@@ -1,6 +1,6 @@
 # PWA bundle sizes
 
-Generated: 2026-11-20T12:37:46.803Z
+Generated: 2026-12-31T15:33:36.936Z
 
 | File | Raw | Gzip |
 |------|-----|------|
