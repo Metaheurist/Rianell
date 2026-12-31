@@ -13,9 +13,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). Version
 - **"Sync wiki to GitHub Wiki" CI job randomly cancelled:** it shared the `ci-bot-push` concurrency group with five jobs that push to this branch. GitHub keeps only one pending job per group, so a newer bot job queuing displaced it, and it was cancelled in 3 of the last 15 `main` runs. It pushes only to the wiki repo, so it now has its own `ci-wiki-sync` group.
 
 ### Security
-- **Dependency updates (Dependabot #146-#148, #150, #152, #154-#157 in one change):** `npm audit` goes from 9 findings (1 critical, `cross-spawn`) to 0.
+- **Dependency updates (Dependabot #146-#148, #150, #152, #154-#158):** `npm audit` goes from 9 findings (1 critical, `cross-spawn`) to 0.
   - The `minimatch` override pinned the vulnerable 11.0.1; it is now ^11.0.31. `glob`, `cross-spawn`, `ws` and `semver` overrides are raised to patched releases.
-  - `@sentry/node` ^11.19.0, `@opentelemetry/core` ^3.1.1, `@babel/core` 7.29.17, `sharp` ^0.35.6, `turbo` ^2.11.14, `lighthouse-ci-action` 13.8.0.
+  - `@sentry/node` ^11.19.0, `@opentelemetry/core` ^3.1.1, `@babel/core` 7.29.21, `sharp` ^0.35.6, `turbo` ^2.11.14, `lighthouse-ci-action` 13.9.0.
   - Python floors: `supabase>=2.34.3`, `cryptography>=51.0.1`, `psycopg[binary]>=3.3.11`, `watchdog>=7.1.1`.
   - `fast-uri` stays on 3.x (#149 not applied): `ajv` 8 needs `^3`, and the root entry exists only to keep that copy patched.
 - **Removed the deleted Supabase project from `index.html`:** the page preconnected to `tcoynycktablxankyriw.supabase.co` and listed it in the CSP `connect-src`. That project no longer exists in public DNS, so every visit spent a failed DNS lookup on it. The live backend comes from `supabase-config.js` at deploy time, and `https://*.supabase.co` in `connect-src` already allows any project. `docs/security-inventory.md` and `security/cloudflare-headers-recommended.md` updated to match.
